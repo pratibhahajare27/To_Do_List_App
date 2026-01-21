@@ -1,0 +1,50 @@
+:host { display: block; font-family: Inter, Roboto, 'Segoe UI', sans-serif; }
+
+
+.uf-wrapper { padding: 24px; background: linear-gradient(#f6f1ee, #efe9e6); min-height: 80vh; }
+
+
+.uf-card {
+max-width: 1100px; margin: 0 auto; background: white; border-radius: 12px; box-shadow: 0 6px 20px rgba(28,30,36,0.08); overflow: hidden;
+}
+
+
+.uf-header { display:flex; align-items:center; justify-content:space-between; padding:24px 28px; border-bottom: 1px solid #f0eaea; }
+.uf-title { font-size:22px; font-weight:700; color:#2e2b2b; }
+.uf-actions { display:flex; gap:12px; align-items:center; }
+.uf-search { width:380px; padding:10px 12px; border-radius:6px; border:1px solid #e7e3e3; }
+.btn { padding:8px 14px; border-radius:8px; border: none; cursor:pointer; }
+.btn-outline { background:transparent; border:1px solid #19a0ff; color:#19a0ff; }
+.btn-primary { background:#ffb74d; color:#2b2b2b; font-weight:600; }
+.btn-ghost { background:transparent; color:#666; }
+
+
+.uf-body { display:flex; gap:18px; padding:20px 28px; }
+.uf-form { flex:0 0 540px; }
+.row { margin-bottom:14px; display:flex; flex-direction:column; }
+.row label { font-size:13px; color:#5b5b5b; margin-bottom:6px; }
+.row input, .row select, .row textarea { padding:10px 12px; border-radius:8px; border:1px solid #eee; font-size:14px; }
+.two-cols { display:flex; gap:12px; }
+.two-cols > div { flex:1; }
+.error { color:#d9534f; font-size:12px; margin-top:6px; }
+
+
+.buttons { display:flex; align-items:center; gap:12px; }
+.spacer { flex:1; }
+.meta { font-size:13px; color:#777; }
+
+
+.uf-preview { flex:1; background:#fafafa; border-radius:8px; padding:12px; border:1px solid #f0efef; min-height:300px; }
+.preview-header { display:grid; grid-template-columns: 1fr 120px 90px; font-weight:700; padding:8px 12px; color:#ffffff; background:#0a84ff; border-radius:6px; }
+.preview-row { display:grid; grid-template-columns: 1fr 120px 90px; padding:12px; align-items:center; border-bottom:1px solid #f0eeee; }
+.status-pill { display:inline-block; padding:6px 10px; background:#e6fff2; border-radius:18px; color:#05623a; font-weight:600; font-size:13px; text-align:center; }
+.preview-footer { padding:10px 12px; color:#8a8a8a; font-size:13px; }
+
+
+.uf-footer { display:flex; justify-content:space-between; padding:12px 24px; border-top:1px solid #f0eaea; color:#8a8a8a; }
+
+
+@media (max-width:1000px) {
+.uf-body { flex-direction:column; }
+.uf-form { width:100%; }
+}

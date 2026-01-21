@@ -1,0 +1,81 @@
+<div style="margin:100px">
+  <h2 style="text-align:center; background-color:antiquewhite">ToDo App</h2>
+
+  <input type="text" style="background-color:cornsilk" [(ngModel)]="newtask"><button style="margin:10px" (click)="add_task()">Add Task</button>
+
+  <p style="background-color:aliceblue;" *ngFor="let item of tasks">
+    &diams;{{item.task}}
+   
+  </p>
+
+
+
+
+  </div>
+
+
+  <div class="uf-wrapper">
+<option *ngFor="let s of statusOptions" [value]="s">{{s}}</option>
+</select>
+</div>
+</div>
+
+
+<div class="row">
+<label>Description</label>
+<textarea formControlName="description" rows="3" placeholder="Short product description (max 250 chars)"></textarea>
+</div>
+
+
+<div class="row two-cols">
+<div>
+<label>Price (₹)</label>
+<input type="number" formControlName="price" placeholder="0.00" />
+<small *ngIf="fm.price.touched && fm.price.invalid" class="error">Price must be ≥ 0</small>
+</div>
+
+
+<div>
+<label>Quantity</label>
+<input type="number" formControlName="quantity" />
+</div>
+</div>
+
+
+<div class="row buttons">
+<button type="submit" class="btn btn-primary">Save Item</button>
+<button type="button" class="btn btn-ghost" (click)="resetForm()">Clear</button>
+<div class="spacer"></div>
+<div class="meta">Preview: <strong>{{form.value.itemName || '—'}}</strong> • {{form.value.category}}</div>
+</div>
+</form>
+
+
+<!-- Right column: table-style preview inspired by your screenshot -->
+<aside class="uf-preview">
+<div class="preview-header">
+<div>Item Name</div>
+<div>Category</div>
+<div>Status</div>
+</div>
+
+
+<!-- static example rows for design; wire these to real data as needed -->
+<div class="preview-row" *ngFor="let i of [1,2,3,4,5]">
+<div>Sample Item {{i}}</div>
+<div>{{categories[i % categories.length]}}</div>
+<div class="status-pill">Active</div>
+</div>
+
+
+<div class="preview-footer">Showing 1-5 of 15 records</div>
+</aside>
+</section>
+
+
+<footer class="uf-footer">
+<div class="left">Tip: use the search box to filter items</div>
+<div class="right">Powered by YourApp</div>
+</footer>
+</div>
+</div>
